@@ -1,0 +1,257 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School | Zaga Institute of Technology</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+      <link rel="stylesheet" href="CSS/GlobalStyles.css">
+       <link rel="stylesheet" href="STYLE.CSS">
+</head>
+<body>
+    <div class="marquee-bar">
+        <marquee scrollamount="6">★ ZAGA INSTITUTE OF TECHNOLOGY — School of Computing & Engineering ★</marquee>
+    </div>
+
+    <header class="zaga-header sticky-top">
+        <div class="container py-2 d-flex flex-wrap align-items-center justify-content-between">
+            <a href="index.html" class="d-flex align-items-center text-decoration-none">
+                <div class="logo-badge me-2"> <img src="LOGO.png" alt="Zaga Institute Logo" class="zaga-logo-img">
+                <span class="brand-title d-none d-md-inline">ZAGA INSTITUTE OF TECHNOLOGY</span>
+            </a>
+            <nav class="navbar navbar-expand-lg p-0">
+                <ul class="navbar-nav align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="school.html">School</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="social-links">
+                <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://twitter.com" target="_blank"><i class="fab fa-x-twitter"></i></a>
+                <a href="https://tiktok.com" target="_blank"><i class="fab fa-tiktok"></i></a>
+            </div>
+        </div>
+    </header><style>
+    /* Main Contact & Application Layout */
+    body{
+        background-color: greenyellow;
+    }
+.zaga-contact-main {
+  max-width: 1140px;
+  margin: 36px auto 64px;
+  padding: 0 18px;
+}
+
+.zaga-form-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
+  gap: 28px;
+  align-items: start;
+}
+
+@media (max-width: 900px) {
+  .zaga-form-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Standard Card Box */
+.zaga-form-card {
+  background: #ffffff;
+  border: 1px solid #d6deeb;
+  border-top: 5px solid #0e2a5c;
+  border-radius: 12px;
+  padding: 28px 30px;
+  box-shadow: 0 10px 28px rgba(14, 42, 92, 0.08);
+}
+
+.zaga-form-card h2,
+.zaga-form-card h3 {
+  font-family: "Arial Black", Arial, sans-serif;
+  color: #0e2a5c;
+  font-size: 1.35rem;
+  margin: 0 0 8px;
+  letter-spacing: 0.3px;
+}
+
+.zaga-form-subtitle {
+  color: #55657d;
+  font-size: 0.95rem;
+  margin: 0 0 22px;
+  line-height: 1.5;
+}
+
+/* Field Rows */
+.zaga-row-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+@media (max-width: 600px) {
+  .zaga-row-2 {
+    grid-template-columns: 1fr;
+  }
+}
+
+.zaga-field {
+  margin-bottom: 18px;
+}
+
+.zaga-field label {
+  display: block;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #0e2a5c;
+  margin-bottom: 6px;
+}
+
+/* Inputs, Select & Textarea */
+.zaga-field input,
+.zaga-field select,
+.zaga-field textarea,
+.zaga-newsletter-row input {
+  width: 100%;
+  box-sizing: border-box;
+  font-family: inherit;
+  font-size: 0.96rem;
+  color: #162236;
+  background: #f8fafd;
+  border: 1.5px solid #c5d1e3;
+  border-radius: 8px;
+  padding: 11px 14px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.zaga-field textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.zaga-field input:focus,
+.zaga-field select:focus,
+.zaga-field textarea:focus,
+.zaga-newsletter-row input:focus {
+  outline: none;
+  background: #ffffff;
+  border-color: #0e2a5c;
+  box-shadow: 0 0 0 3px rgba(244, 124, 32, 0.25);
+}
+
+/* Newsletter Inline Row */
+.zaga-newsletter-row {
+  display: flex;
+  gap: 10px;
+  align-items: stretch;
+}
+
+.zaga-newsletter-row input {
+  flex: 1 1 auto;
+}
+
+/* Buttons */
+.zaga-btn-primary {
+  background: #f47c20;
+  color: #081b3d;
+  font-weight: 800;
+  font-size: 0.96rem;
+  border: 2px solid #f47c20;
+  border-radius: 8px;
+  padding: 12px 24px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.zaga-btn-primary:hover {
+  background: #e06b12;
+  border-color: #e06b12;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(244, 124, 32, 0.3);
+}
+
+.zaga-btn-navy {
+  background: #0e2a5c;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.94rem;
+  border: 2px solid #0e2a5c;
+  border-radius: 8px;
+  padding: 0 20px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.zaga-btn-navy:hover {
+  background: #f47c20;
+  border-color: #f47c20;
+  color: #081b3d;
+}
+
+</style>
+
+<main class="zaga-contact-main">
+  <div class="zaga-form-grid">
+    <!-- Application Form -->
+    <section class="zaga-form-card" id="apply">
+      <h2>Student Application Form</h2>
+      <p class="zaga-form-subtitle">Complete your details below to register for the upcoming intake.</p>
+
+      <form id="applicationForm">
+        <div class="zaga-field">
+          <label for="appName">Full Name</label>
+          <input type="text" id="appName" placeholder="e.g. Nakato Grace" required>
+        </div>
+
+        <div class="zaga-row-2">
+          <div class="zaga-field">
+            <label for="appEmail">Email</label>
+            <input type="email" id="appEmail" placeholder="student@example.com" required>
+          </div>
+          <div class="zaga-field">
+            <label for="appPhone">Phone</label>
+            <input type="tel" id="appPhone" placeholder="+256 700 000 000" required>
+          </div>
+        </div>
+
+        <div class="zaga-field">
+          <label for="appCourse">Select Course</label>
+          <select id="appCourse" required>
+            <option value="Web Development">Web Development</option>
+            <option value="Networking">Networking</option>
+            <option value="Cyber Security">Cyber Security</option>
+            <option value="Computer Repair">Computer Repair</option>
+            <option value="Graphic Design">Graphic Design</option>
+          </select>
+        </div>
+
+        <div class="zaga-field">
+          <label for="appMessage">Message / Notes</label>
+          <textarea id="appMessage" placeholder="Any background info or questions..."></textarea>
+        </div>
+
+        <button type="submit" class="zaga-btn-primary">Submit Application</button>
+      </form>
+    </section>
+
+    <!-- Newsletter Box -->
+    <aside class="zaga-form-card">
+      <h3>Newsletter &amp; Email Updates</h3>
+      <p class="zaga-form-subtitle">Subscribe to receive admission dates, scholarships, and tech news.</p>
+
+      <form id="emailForm" class="zaga-newsletter-row">
+        <input type="email" id="subEmail" placeholder="Enter your email" required>
+        <button type="submit" class="zaga-btn-navy">Save</button>
+      </form>
+    </aside>
+  </div>
+</main>
+  <footer class="zaga-footer text-center">
+        <p class="mb-0">&copy; 2026 Zaga Institute of Technology. All Rights Reserved.</p>
+    </footer>
